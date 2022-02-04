@@ -2,11 +2,11 @@ This page is in progress. This will document our workflows for managing and push
 
 
 # Overview
-MySQL database
-pythonanywhere
+* MySQL database
+* pythonanywhere
 
 # Connecting to the database
-Reference repo secrets to store passwords
+* Reference repo secrets to store passwords
 
 # Migrating code changes to pythonanywhere
 
