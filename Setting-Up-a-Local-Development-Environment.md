@@ -15,11 +15,7 @@ Complete the following steps on your local machine.
      - Create your own root account
      - Create a DB Admin user with username 'quicdbadmin' and password 'quicdbadmin'.
 4. In MySQL Workbench, create a MySQL connection to your MySQL server on localhost (if it is not available by default). Try connecting to it.
-5. Run the query: ```CREATE SCHEMA `nbollig$rt_quic_db`;```
-6. Go to Server > Data Import.
-6. In the "Import from Dump Project Folder", navigate to `/database` in your local git repo.
-7. Select the `nbollig$rt_quic_db` schema to import, and on the right make sure that all available Schema Objects are selected. Press Start Import.
-8. Run the query: ```Insert into team (team_ID, name) values (1, 'Create New Team');```
+5. Run remaining database configuration steps from this [[page|Quake Database]].
 
 ## Install Python
 Install Python 3.6 by following the instructions [here](https://www.python.org/downloads/release/python-368/).
