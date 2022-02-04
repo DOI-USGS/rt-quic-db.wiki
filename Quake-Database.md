@@ -28,6 +28,7 @@ Install MySQL Community Server 8.0 by following the instructions [here](https://
 5. In the "Import from Dump Project Folder", navigate to `/database` in the git repo.
 6. Select the `nbollig$rt_quic_db` schema to import, and on the right make sure that all available Schema Objects are selected. Press Start Import.
 7. Run the query: ```Insert into team (team_ID, name) values (1, 'Create New Team');```
+8. Run the query: `SET GLOBAL local_infile = true;`
 
 # Connecting App to Database
 [under construction]
