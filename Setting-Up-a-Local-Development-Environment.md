@@ -15,7 +15,7 @@ Complete the following steps on your local machine.
      - Create your own root account
      - Create a DB Admin user with username 'quicdbadmin' and password 'quicdbadmin'.
 4. In MySQL Workbench, create a MySQL connection to your MySQL server on localhost (if it is not available by default). Try connecting to it.
-5. Run remaining database configuration steps and SQL queries from this [[page|Quake Database]].
+5. Run remaining database configuration steps and setup SQL queries from this [[page|Quake Database]].
 
 ## Install Python
 Install Python 3.6 by following the instructions [here](https://www.python.org/downloads/release/python-368/).
