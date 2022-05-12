@@ -40,7 +40,7 @@ Follow the instructions on this [[page|Adding Research Teams]] to create an appl
 Note: Don't email the development team with your team information (Step 3 of Team Admin User Registration). Instead, perform the indicated steps to create your team, affiliate it with your user, and activate your user.
 
 ## Review System Admin Workflows
-1. Navigate to the Quake [user documentation](nathanbollig.github.io/rt-quic-db/). In the System Administration section, read about creating locations and plate templates. 
+1. Navigate to the Quake [user documentation](nathanbollig.github.io/rt-quic-db). In the System Administration section, read about creating locations and plate templates. 
 2. Create 1 location and 1 plate template for your team. (This is something a system admin would do in advance for their end users.)
 3. Later, consider practicing the admin workflow of activating and setting up a new user, as described in the documentation.
 
