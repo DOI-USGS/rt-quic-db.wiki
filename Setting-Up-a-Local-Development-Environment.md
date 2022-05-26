@@ -49,10 +49,10 @@ Pretend you are a non-administrative end user, and follow the Quick Start Guide 
 
 # Development Workflows
 
-Make sure that, to the extent possible, you are running the most current application code and using the most current database schema in your local MySQL server. Make sure to push your updates to the git repo. Currently we are using a single branch (master), but we can discuss whether we should maintain multiple branches in the future.
+Make sure that, to the extent possible, you are running the most current application code and using the most current database schema in your local MySQL server. Make sure to push your updates to the correct branch in the git repo, which we will determine together.
 
 ## Pushing Updates to Application Code
-To push updates to application code (python, HTML, CSS, JavaScript), create a commit and push your changes to this GitHub repository.
+To push updates to application code (python, HTML, CSS, JavaScript), create a commit and push your changes to the correct branch in this GitHub repository.
 
 ## Pushing Updates to Database Schema
 The `database` folder in this repo contains the .sql files that can be used to import the database schema into a local MySQL server. Most files represent table schema only, except tables starting with "c_" (category lists) and "userroledefinitions". For these tables, the .sql files should contain schema and data.
