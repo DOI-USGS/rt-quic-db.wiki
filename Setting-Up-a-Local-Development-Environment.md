@@ -46,7 +46,6 @@ Note: Don't email the development team with your team information (Step 3 of Tea
 
 ## Review End User Workflows
 Pretend you are a non-administrative end user, and follow the Quick Start Guide on the application home page. Assay .csv files will be available in our project Google Drive.
-NOTE: The Quick Start Guide on the application home page is currently out of date - some steps need to be updated.
 
 # Development Workflows
 
