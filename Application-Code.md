@@ -12,7 +12,7 @@ There are two application routes (`/fillWellEdit` and `submitWellEdits`) that re
        * `field value` is the actual value of the indicated field, only specified if all wells agree
        * `'wc' or 'assay' or 'both'` indicates a lookup location. Some fields appear in both the Well Condition record and the Assay record, and this indicates the lookup location for the value in this field. This is only specified if all wells agree. The value of 'both' indicates that all fields agree but they have values coming from both lookup locations.
 
-     The `well_summary` dictionary can be used to populate the Well Edit form in the desired way. Notably, the user can select one or more wells to edit. When the Well Edit form is opened for the selected wells, the fields are only populated if all selected wells agree. The case of conflicting values is distinguished from missing values using the boolean flag. The lookup location is informational only, and is not used in the Well Edit form.
+     The `well_summary` dictionary can be used to populate the Well Edit form in the desired way. Notably, the user can select one or more wells to edit. When the Well Edit form is opened for the selected wells, the fields are only populated if all selected wells agree. The case of conflicting values is distinguished from missing values using the boolean flag. The lookup location is not used for displaying information in the Well Edit form, but is used when saving data.
 
      In this method, a `well_data` dictionary is constructed as a first step to creating `well_summary`. This dictionary is indexed by well condition ID. These are reindexed by field name into the `well_summary` dictionary.
 
