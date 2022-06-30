@@ -28,6 +28,14 @@ You can use a different IDE, but here is what I do to open this as a project in 
 3. Create a virtual environment with Python 3.6 base interpreter and `/rt-quic-db/requirements.txt` for dependencies.
 4. Wait for package installation to complete.
 
+## Setting Environment Variables
+The application reads environment variables from a file called `vars.env`, but this file is not available in the public repository because it contains authentication tokens to third-party services used by the application. Many of the application's functions will work without this, but the following functions will be affected if the environment variables are not available:
+ * Error logging
+ * Account recovery via email
+ * Submit feedback (automatic Github issue creation) 
+
+To set environment variables, obtain and place `vars.env` in the `\main` directory of the local installation.
+
 # Getting Started
 
 ## Running the Application
