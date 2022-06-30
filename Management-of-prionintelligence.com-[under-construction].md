@@ -7,6 +7,7 @@ This page is in progress. This will document our workflows for managing and push
 
 # Connecting to the database
 * Reference repo secrets to store passwords
+* Setting environment variables
 
 # Migrating code changes to pythonanywhere
 
