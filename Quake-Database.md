@@ -35,6 +35,7 @@ Install MySQL Community Server 8.0 by following the instructions [here](https://
 4. Go to Server > Data Import.
 5. In the "Import from Dump Project Folder", navigate to `/database` in the git repo.
 6. Select the `nbollig$rt_quic_db` schema to import, and on the right make sure that all available Schema Objects are selected. Press Start Import.
+7. Right-click `nbollig$rt_quic_db` and Set as Default Schema.
 
 ## Setup SQL Queries
 Run the following queries once in a fresh database.
