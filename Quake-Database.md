@@ -30,7 +30,7 @@ Install MySQL Community Server 8.0 by following the instructions [here](https://
      - Use Legacy Authentication Method (Retain MySQL 5.x Compatibility)
      - Create a root account
      - Create a DB Admin user with username 'quicdbadmin' and password 'quicdbadmin'.
-2. In MySQL Workbench, create a MySQL connection to the MySQL server.
+2. In MySQL Workbench, create a MySQL connection to the MySQL server using root account.
 3. Run the query: ```CREATE SCHEMA `nbollig$rt_quic_db`;```
 4. Go to Server > Data Import.
 5. In the "Import from Dump Project Folder", navigate to `/database` in the git repo.
