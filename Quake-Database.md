@@ -38,5 +38,5 @@ Install MySQL Community Server 8.0 by following the instructions [here](https://
 
 ## Setup SQL Queries
 Run the following queries once in a fresh database.
-* ```Insert into team (team_ID, name) values (1, 'Create New Team');```
+* ```Insert into team (team_ID, name) values (1, '...Create New Team...');```
 * `SET GLOBAL local_infile = true;`
