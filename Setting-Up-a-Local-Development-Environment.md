@@ -10,7 +10,7 @@ Complete the following steps on your local machine.
 ## Database Setup
 1. Install MySQL Workbench 8.0 by following the instructions [here](https://dev.mysql.com/downloads/workbench/).
 2. Install MySQL Community Server 8.0 by following the instructions [here](https://dev.mysql.com/downloads/mysql/).
-     - If installing on Unix or macOS, lower_case_table_names should be set to 1 using the instructions [here](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_lower_case_table_names).
+     - If installing on Unix or macOS, the system variable `lower_case_table_names` should be set to 1 using the instructions [here](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_lower_case_table_names).
 3. After installation of MySQL Community Server, configure with default settings and:
      - Use Legacy Authentication Method (Retain MySQL 5.x Compatibility)
      - Create your own root account
