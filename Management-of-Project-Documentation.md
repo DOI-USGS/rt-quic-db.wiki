@@ -1,7 +1,3 @@
-# Technical Wiki
-
-Use this wiki for technical steps and details relevant to the development team.
-
 # End-User Documentation
 ## Summary of Documentation Framework
 End-user documentation is hosted at [nathanbollig.github.io/rt-quic-db/](nathanbollig.github.io/rt-quic-db/). This is rendered from the `/docs` subfolder of the repo. The website's `index.html` file resides in `/docs/_build/html/`, but GitHub only renders a file called `index.html` in the top level of the doc directory, which is set to `/docs` and cannot be any deeper. Therefore, there is a manually created file `/docs/index.html` which simply redirects to `/docs/_build/html/index.html` when rendered. As long as this file is not deleted, it does not need to be touched to update the documentation in the future.
