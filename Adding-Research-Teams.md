@@ -1,3 +1,5 @@
+Follow these instructions whenever a new research team is to be added. First, the intended admin user will register a new account. Second, a developer will create the new team and affiliate the user record with the new team.
+
 # Team Admin User Registration
 
 Before a new team can be created, the organization will need to specify a person who will serve as the Team Admin. This person will register as a new user, using the following steps:
