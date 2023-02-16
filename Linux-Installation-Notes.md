@@ -18,7 +18,7 @@ sudo apt-get install python3-venv
 sudo python3.7 -m venv quake_env
 source /opt/quake/quake_env/bin/activate
 sudo chmod -R 2775 /opt/quake
-git clone git@github.com:nathanbollig/rt-quic-db.git
+git clone https://github.com/DOI-USGS/rt-quic-db.git
 pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org -r /opt/quake/rt-quic-db/requirements.txt
 ```
 
