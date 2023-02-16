@@ -1,5 +1,3 @@
-# Development Workflows
-
 Make sure that, to the extent possible, you are running the most current application code and using the most current database schema in your local MySQL server. Make sure to push or submit pull requests to the correct branch in the git repo.
 
 ## Pushing Updates to Application Code
