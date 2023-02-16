@@ -1,6 +1,6 @@
 Follow these instructions whenever a new research team is to be added. First, the intended admin user will register a new account. Second, a developer will create the new team and affiliate the user record with the new team.
 
-# Team Admin User Registration
+## Team Admin User Registration
 
 Before a new team can be created, the organization will need to specify a person who will serve as the Team Admin. This person will register as a new user, using the following steps:
 
@@ -8,7 +8,7 @@ Before a new team can be created, the organization will need to specify a person
 2. You will not be able to login (technically, the user is an inactive user affiliated with this dummy team)
 3. Email developer team with your name, the email address associated with your account, and name of your new team.
 
-# Team Creation and Team Admin Affiliation
+## Team Creation and Team Admin Affiliation
 
 Because new team creation is a rare event that only needs to be completed once for a research team, currently the process is not automatic. A Quake developer will have to perform the following steps to create the team and affiliate the Team Admin with that newly-created team record.
 
