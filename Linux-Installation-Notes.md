@@ -50,7 +50,7 @@ sudo chmod -R 2775 /opt/quake
 ```
 
 ### Supply environmental variables
-move vars.env to /opt/quake
+move `vars.env` to `/opt/quake`
 
 ### Connection from local machine to Linux workstation with port forwarding
 Port forwarding in PuTTY
