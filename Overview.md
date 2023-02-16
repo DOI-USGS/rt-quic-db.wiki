@@ -32,4 +32,4 @@ A fresh database needs to be populated with certain data that is common/shared a
 3. Later, consider practicing the admin workflow of activating and setting up a new user, as described in the documentation.
 
 ### Review End User Workflows
-Pretend you are a non-administrative end user, and follow the Quick Start Guide on the application home page. Assay .csv files will be available in our project Google Drive.
+Pretend you are a non-administrative end user, and follow the Quick Start Guide on the application home page.
