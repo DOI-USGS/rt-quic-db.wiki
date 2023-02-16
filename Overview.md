@@ -1,7 +1,5 @@
-This page describes the database structure, common data, and configuration instructions for a new Quake environment. 
-
-# Overview of Database Structure and Common Data
-## Schema
+# Overview of Quake
+## Database Schema
 Quake is built on top of a MySQL database. The output of the RT-QuIC instrument is represented as an `assay`, which includes a set of wells. Wells of a given assay are represented by `well_condition` records. There is a time series of fluorescence values (an `observation` record at each time point) associated with each well. Certain metadata, `location`, and `plate` (plate template) records are logically associated with the assay. Other metadata are associated with the well, including `sample` records that represent the sample placed into a given well.
 
 An organization in Quake is represented as a `Team`. Users (`users`) are affiliated with a team via `teamaffiliatedwithuser`. Locations, plate templates, samples, and assays are team-specific. Users are granted security points via `usersecurity`. 
