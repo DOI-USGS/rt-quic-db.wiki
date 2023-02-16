@@ -18,24 +18,19 @@ A fresh database needs to be populated with certain data that is common/shared a
    - `c_usstates`: rows correspond to the options in US State category lists in Quake
    - `userroledefinitions`: rows represent associations of security points with user roles
 
-# Database Setup
+# Getting Started
 
-## Installation
-Install MySQL Community Server 8.0 by following the instructions [here](https://dev.mysql.com/downloads/mysql/).
+### Installation
+[[Install Quake|Installation]]
 
-## Configuration
-1. After installation of MySQL Community Server, configure with default settings and:
-     - Use Legacy Authentication Method (Retain MySQL 5.x Compatibility)
-     - Create a root account
-     - Create a DB Admin user with username 'quicdbadmin' and password 'quicdbadmin'.
-2. In MySQL Workbench, create a MySQL connection to the MySQL server using root account.
-3. Run the query: ```CREATE SCHEMA `nbollig$rt_quic_db`;```
-4. Go to Server > Data Import.
-5. In the "Import from Dump Project Folder", navigate to `/database` in the git repo.
-6. Select the `nbollig$rt_quic_db` schema to import, and on the right make sure that all available Schema Objects are selected. Press Start Import.
-7. Right-click `nbollig$rt_quic_db` and Set as Default Schema.
+### Running the Application
+1. Run `app_server.py` to start the application. Note at the bottom of this file, where the port number is specified (currently 55555).
+2. Using a browser, connect to `localhost:55555` to access the user interface.
 
-## Setup SQL Queries
-Run the following queries once in a fresh database.
-* ```Insert into team (team_ID, name) values (1, '...Create New Team...');```
-* `SET GLOBAL local_infile = true;`
+### Review System Admin Workflows
+1. Navigate to the Quake [user documentation](https://nathanbollig.github.io/rt-quic-db). In the System Administration section, read about creating locations and plate templates. 
+2. Create 1 location and 1 plate template for your team. (This is something a system admin would do in advance for their end users.)
+3. Later, consider practicing the admin workflow of activating and setting up a new user, as described in the documentation.
+
+### Review End User Workflows
+Pretend you are a non-administrative end user, and follow the Quick Start Guide on the application home page. Assay .csv files will be available in our project Google Drive.
