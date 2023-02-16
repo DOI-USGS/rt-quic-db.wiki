@@ -1,13 +1,6 @@
-# Setup and Installation
-
-## Approach
 Each developer will run the application locally for development, including a locally-hosted MySQL database. The team will stay synchronized by using GitHub to share application code. Any updates to database schema should be tracked and pushed to a directory in this repository (as explained below), so that other users can update the schema on their machine. We are doing this temporarily to avoid the cost of hosting a database in the cloud.
 
-## Clone the Repo
-1. Go to your desired local main project directory
-2. `git clone https://github.com/DOI-USGS/rt-quic-db.git`
-
-## Database Setup
+# Database Setup
 ### MySQL Installation
 1. Install MySQL Workbench 8.0 by following the instructions [here](https://dev.mysql.com/downloads/workbench/).
 2. Install MySQL Community Server 8.0 by following the instructions [here](https://dev.mysql.com/downloads/mysql/).
@@ -33,10 +26,11 @@ Run the following queries once in a fresh database.
 * ```Insert into team (team_ID, name) values (1, '...Create New Team...');```
 * `SET GLOBAL local_infile = true;`
 
-## Install Python
+# Python Setup
+### Install Python
 Install Python 3.7 by following the instructions [here](https://www.python.org/downloads/). Note: Later versions of Python may work, but have not been thoroughly tested.
 
-## Recommended: Open Project in PyCharm
+### Recommended: Open Project in PyCharm
 You can use a different IDE, but here is what I do to open this as a project in PyCharm.
 
 1. Install PyCharm Community Edition by following the instructions [here](https://www.jetbrains.com/pycharm/download).
@@ -44,10 +38,15 @@ You can use a different IDE, but here is what I do to open this as a project in 
 3. Create a virtual environment with Python 3.7 base interpreter and `/rt-quic-db/requirements.txt` for dependencies.
 4. Wait for package installation to complete.
 
-## Setting Environment Variables
+# Files Setup
+### Clone the Repo
+1. Go to your desired local main project directory
+2. `git clone https://github.com/DOI-USGS/rt-quic-db.git`
+
+### Setting Environment Variables
 The application reads environment variables from a file called `vars.env`, but this file is not available in the public repository because it contains authentication tokens to third-party services used by the application.
 
-To set environment variables, obtain and place `vars.env` in the `\main` directory of the local installation.
+To set environment variables, obtain and place `vars.env` in the main directory of the local installation.
 
 The following variables are required:
 * FLASK_KEY
@@ -69,7 +68,6 @@ Many of the application's functions will work without the optional variables, bu
 * Submit feedback (automatic Github issue creation)
 
 # Application Setup
-
 ### Running the Application
 1. Run `app_server.py` to start the application. Note at the bottom of this file, where the port number is specified (currently 55555).
 2. Using a browser, connect to `localhost:55555` to access the user interface.
