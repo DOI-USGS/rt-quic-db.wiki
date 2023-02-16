@@ -26,18 +26,6 @@ Run the following queries once in a fresh database.
 * ```Insert into team (team_ID, name) values (1, '...Create New Team...');```
 * `SET GLOBAL local_infile = true;`
 
-# Python Setup
-### Install Python
-Install Python 3.7 by following the instructions [here](https://www.python.org/downloads/). Note: Later versions of Python may work, but have not been thoroughly tested.
-
-### Recommended: Open Project in PyCharm
-You can use a different IDE, but here is what I do to open this as a project in PyCharm.
-
-1. Install PyCharm Community Edition by following the instructions [here](https://www.jetbrains.com/pycharm/download).
-2. Open the local git repo `rt-quic-db` as a project in PyCharm.
-3. Create a virtual environment with Python 3.7 base interpreter and `/rt-quic-db/requirements.txt` for dependencies.
-4. Wait for package installation to complete.
-
 # Files Setup
 ### Clone the Repo
 1. Go to your desired local main project directory
@@ -66,6 +54,18 @@ Many of the application's functions will work without the optional variables, bu
 * Error logging
 * Account recovery via email
 * Submit feedback (automatic Github issue creation)
+
+# Python Setup
+### Install Python
+Install Python 3.7 by following the instructions [here](https://www.python.org/downloads/). Note: Later versions of Python may work, but have not been thoroughly tested.
+
+### Recommended: Open Project in PyCharm
+You can use a different IDE, but here is what I do to open this as a project in PyCharm.
+
+1. Install PyCharm Community Edition by following the instructions [here](https://www.jetbrains.com/pycharm/download).
+2. Open the local git repo `rt-quic-db` as a project in PyCharm.
+3. Create a virtual environment with Python 3.7 base interpreter and `/rt-quic-db/requirements.txt` for dependencies.
+4. Wait for package installation to complete.
 
 # Application Setup
 ### Running the Application
