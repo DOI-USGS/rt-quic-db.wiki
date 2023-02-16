@@ -19,7 +19,7 @@ Complete the following steps on your local machine.
 5. Run remaining database configuration steps and setup SQL queries from this [[page|Quake Database]].
 
 ## Install Python
-Install Python 3.6 by following the instructions [here](https://www.python.org/downloads/release/python-368/).
+Install Python 3.7 by following the instructions [here](https://www.python.org/downloads/). Note: Later versions of Python may work, but have not been thoroughly tested.
 
 ## Recommended: Open Project in PyCharm
 You can use a different IDE, but here is what I do to open this as a project in PyCharm.
