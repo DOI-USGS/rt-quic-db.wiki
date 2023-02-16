@@ -1,4 +1,4 @@
-Place for notes about application code.
+Page for notes about application code.
 
 ## Well Edit
 
