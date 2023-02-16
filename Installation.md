@@ -1,4 +1,6 @@
-Each developer will run the application locally for development, including a locally-hosted MySQL database. The team will stay synchronized by using GitHub to share application code. Any updates to database schema should be tracked and pushed to a directory in this repository (as explained below), so that other users can update the schema on their machine. We are doing this temporarily to avoid the cost of hosting a database in the cloud.
+Each developer will run the application locally for development, including a locally-hosted MySQL database. The team will stay synchronized by using GitHub to share application code. Any updates to database schema should be tracked and pushed to a directory in this repository (as explained [[here|Development Workflows]]), so that other users can update the schema on their machine. We are doing this temporarily to avoid the cost of hosting a database in the cloud.
+
+The general installation steps are detailed below. If installing on a Linux platform, these [[notes|Linux Installation Notes]] may also be helpful.
 
 # Database Setup
 ### MySQL Installation
