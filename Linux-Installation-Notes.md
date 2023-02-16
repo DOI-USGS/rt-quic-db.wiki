@@ -43,6 +43,15 @@ sudo netstat --tcp --udp --listening --program --numeric
 ```
 Under "local address", 3306 should not have been opened to anything other than localhost.
 
+### Create log directory
+```
+mkdir /opt/quake/logs
+sudo chmod -R 2775 /opt/quake
+```
+
+### Supply environmental variables
+move vars.env to /opt/quake
+
 ### Connection from local machine to Linux workstation with port forwarding
 Port forwarding in PuTTY
 1. Select Local
@@ -56,12 +65,6 @@ Port forwarding in PuTTY
 9. Connect via SSH
 
 ![image](https://user-images.githubusercontent.com/124929789/219470458-3a14d451-c584-4c30-88ae-017b489709cb.png)
-
-### Create log directory
-```
-mkdir /opt/quake/logs
-sudo chmod -R 2775 /opt/quake
-```
 
 ### Updating codebase
 ```
