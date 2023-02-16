@@ -24,4 +24,4 @@ If you update the database schema (add or edit a column, create new table, etc.)
 Please ensure the associated commit messages and/or pull request documents a clear description of the schema change you made and why.
 
 ## Pushing updates to end-user documentation
-Follow the instructions [[here|Management of Project Documentation]].
+Follow the instructions [[here|End-User Documentation]].
