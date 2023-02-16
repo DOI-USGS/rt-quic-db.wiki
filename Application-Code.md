@@ -1,4 +1,6 @@
-# Well Edit
+Place for notes about application code.
+
+## Well Edit
 
 There are two application routes (`/fillWellEdit` and `submitWellEdits`) that rely on the `ManageWC` class from `model.py`. Below is a summary of several of the methods available in the `ManageWC` class:
 
