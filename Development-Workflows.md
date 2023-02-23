@@ -25,3 +25,8 @@ Please ensure the associated commit messages and/or pull request documents a cle
 
 ## Pushing updates to end-user documentation
 Follow the instructions [[here|End-User Documentation]].
+
+## Creating new release
+Tasks related to creating a new release:
+* Update release number in metadata file `code.json`
+* Update the release number in end-user documentation
