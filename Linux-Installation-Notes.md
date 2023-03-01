@@ -71,6 +71,7 @@ Port forwarding in PuTTY
 cd /opt/quake/rt-quic-db
 git pull
 ```
+Then, stop and re-run the application for the changes to take effect.
 
 ### Running application
 ```
